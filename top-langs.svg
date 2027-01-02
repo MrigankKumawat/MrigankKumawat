@@ -45,14 +45,37 @@
             text-anchor="end"
             font-family="Segoe UI, Ubuntu, sans-serif"
         >
-            77.34%
+            61.62%
         </text>
         
-        <circle cx="28" cy="114" r="5" fill="#E34C26" />
+        <circle cx="28" cy="114" r="5" fill="#3178C6" />
 
         <text
             x="42"
             y="119"
+            fill="#C9D1D9"
+            font-size="14"
+            font-family="Segoe UI, Ubuntu, sans-serif"
+        >
+            TypeScript
+        </text>
+
+        <text
+            x="365"
+            y="119"
+            fill="#2F81F7"
+            font-size="14"
+            text-anchor="end"
+            font-family="Segoe UI, Ubuntu, sans-serif"
+        >
+            17.57%
+        </text>
+        
+        <circle cx="28" cy="148" r="5" fill="#E34C26" />
+
+        <text
+            x="42"
+            y="153"
             fill="#C9D1D9"
             font-size="14"
             font-family="Segoe UI, Ubuntu, sans-serif"
@@ -62,36 +85,13 @@
 
         <text
             x="365"
-            y="119"
-            fill="#2F81F7"
-            font-size="14"
-            text-anchor="end"
-            font-family="Segoe UI, Ubuntu, sans-serif"
-        >
-            15.20%
-        </text>
-        
-        <circle cx="28" cy="148" r="5" fill="#F1E05A" />
-
-        <text
-            x="42"
-            y="153"
-            fill="#C9D1D9"
-            font-size="14"
-            font-family="Segoe UI, Ubuntu, sans-serif"
-        >
-            JavaScript
-        </text>
-
-        <text
-            x="365"
             y="153"
             fill="#2F81F7"
             font-size="14"
             text-anchor="end"
             font-family="Segoe UI, Ubuntu, sans-serif"
         >
-            4.85%
+            12.11%
         </text>
         
         <circle cx="28" cy="182" r="5" fill="#563D7C" />
@@ -114,10 +114,10 @@
             text-anchor="end"
             font-family="Segoe UI, Ubuntu, sans-serif"
         >
-            1.26%
+            4.49%
         </text>
         
-        <circle cx="28" cy="216" r="5" fill="#3178C6" />
+        <circle cx="28" cy="216" r="5" fill="#F1E05A" />
 
         <text
             x="42"
@@ -126,7 +126,7 @@
             font-size="14"
             font-family="Segoe UI, Ubuntu, sans-serif"
         >
-            TypeScript
+            JavaScript
         </text>
 
         <text
@@ -137,7 +137,7 @@
             text-anchor="end"
             font-family="Segoe UI, Ubuntu, sans-serif"
         >
-            1.07%
+            3.99%
         </text>
         
         <circle cx="28" cy="250" r="5" fill="#E38C00" />
@@ -160,7 +160,7 @@
             text-anchor="end"
             font-family="Segoe UI, Ubuntu, sans-serif"
         >
-            0.28%
+            0.22%
         </text>
         
 
